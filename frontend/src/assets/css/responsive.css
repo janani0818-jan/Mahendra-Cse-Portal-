@@ -1,0 +1,41 @@
+/* Responsive Stylesheet for Mahendra Institute of Technology Portal */
+
+@media (max-width: 991.98px) {
+  .custom-navbar .navbar-nav {
+    background-color: rgba(6, 30, 51, 0.98);
+    padding: 1rem;
+    border-radius: 12px;
+    margin-top: 0.5rem;
+    border: 1px solid rgba(0, 180, 216, 0.2);
+  }
+  
+  .hero-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .top-announcement-bar {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .profile-card {
+    margin-bottom: 1rem;
+  }
+
+  .footer-main {
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .btn {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
